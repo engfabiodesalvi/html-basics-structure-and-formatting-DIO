@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trilha HTML - Dio</title>
+    <style>
+        .span1 {
+            color: red;
+        }
+        .span2 {
+            font-weight: bold;
+            color: aquamarine;
+        }
+        .row {
+            margin:5px;
+        }
+        label {
+            width:100px;
+            text-align: right;
+            display: inline-block;
+            padding-right: 5px;
+        }
+        fieldset {
+            margin: 15px 0;
+            border-radius: 10px;
+            border-color: lightgray;
+        }
+        .parentcard {
+            position: relative;
+            height:  300px;
+            width: 500px;
+            background-color:bisque;
+        }
+        .card1 {
+            border: solid 1px black;
+            width: 150px;
+            height: 150px;
+            position: absolute;
+            left: 40%;
+            top: 40%;
+            z-index: 1;
+            background-color: hsl(160, 50%, 75%, 0.7);
+        }
+        .card2 {
+            border: solid 1px black;
+            width: 110px;
+            height: 110px;
+            position: absolute;
+            left: 35%;
+            top: 35%;
+            z-index: 2;
+            background-color: rgba(225, 200, 10, 0.5);
+        }        
+        /*
+        red
+        aquamarine
+        rgb(0, 200, 150)
+        rgba(45, 125, 26, 0.5)
+        hsl(240, 50%, 60%)
+        hsla(240, 50%, 60%, 0.9)
+        */
+    </style>
+</head>
+<body>
+    <h1>HTML I: Conceitos Básicos</h1>
+
+    <h2>Estruturando o HTML do projeto + Formatações</h2>
+
+    <h3>Aplicando estilos e formatações</h3>
+
+    <p><i>Programe</i> o seu futuro global agora!</p>
+
+    <p><u><b>Programe</b></u> o seu futuro global agora!</p>
+
+    <p><mark>Programe</mark> o seu futuro global agora!</p>
+
+    <p>Programe<sup>*</sup> o seu futuro global agora!</p>
+
+    <p>Equação: A.x<sup>2</sup> + B.x + C = 10</p>
+
+    <p>Fórmula da água: H<sub>2</sub>O.</p>
+    
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati corporis accusantium similique non consequuntur error sint eius dolorum voluptatibus blanditiis!</p>
+
+    <blockquote>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda distinctio optio expedita ipsum ut explicabo temporibus itaque tempore tenetur laboriosam.</blockquote>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita error nobis dolores, consequuntur ratione natus ullam voluptatem explicabo aperiam facilis?</p>
+
+    <!--Significado semântico-->
+    <p><strong>Programe</strong> o seu futuro global agora!</p>
+
+    <!-- Tag <font> obsoleta! Utilizar CSS! -->
+    <p><font color="red" face="'Trebuchet MS', Arial, Tahoma">Programe</font> o seu futuro global agora!</p>    
+    
+    <p><font color="red" face="'Trebuchet MS', Arial, Tahoma"><i>Programe</i></font> o seu futuro global agora!</p>
+    
+    <p><font color="red" face="'Trebuchet MS', Arial, Tahoma"><u>Programe</u></font> o seu futuro global agora!</p>
+
+    <h3>Tags &lt;div&gt; e &lt;span&gt;</h3>
+
+    <!--Menu lateral!-->
+    <div id="menu-lateral">
+        <div id="links">
+            <ul>
+                <li><a href="#">Link 1</a></li>
+                <li><a href="#">Link 2</a></li>
+                <li><a href="#">Link 3</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 
+        <span> for inline porpuse!
+        Styling or targeting small inline content (text, images)
+        -->
+    <p>Dio<span class="span1">.</span>me</p>
+    <p><span class="span2">Dio.</span>me</p>
+
+    <h3>Tag &lt;fieldset&gt;</h3>
+
+    <h4>Formulário de cadastro</h4>
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <div class="row">
+                <label>Nome: </label><input type="text" />
+                <label>E-mail: </label><input type="text" />            
+            </div>
+            <div class="row">
+                <label>Profissão: </label><input type="text" />
+                <label>Empresa: </label><input type="text" />
+            </div>            
+        </fieldset>
+
+        <fieldset>
+            <legend>Endereço</legend>
+            <div class="row">
+                <label>Endereço: </label><input type="text" />
+                <label>Número: </label><input style="width: 30px" type="text" width="10" />
+            </div>       
+            <div class="row">
+                <label>Bairro: </label><input type="text" />            
+            </div>        
+            <div class="row">
+                <label>Cidade/UF: </label><input type="text" />            
+            </div>        
+        </fieldset> 
+
+        <fieldset>
+            <legend>Informações de contato</legend>
+            <div class="row">
+                <label>Celular: </label><input type="text" />
+                <label>Whatsapp: </label><input type="text" />
+            </div>        
+            <div class="row">
+                <label>Linkedin: </label><input type="text" />
+                <label>Github: </label><input type="text" />
+            </div>         
+        </fieldset>
+
+        <br />
+
+        <div class="row">
+            <button type="reset">
+                Limpar
+            </button>
+            <button type="submit">
+                Enviar formulário
+            </button>            
+        </div>         
+
+    <h3>Tag &lt;embed&gt;</h3>
+
+    <h4>Embeds vs Iframes</h4>        
+
+        <embed src="./cap_tela/2 Estruturando HTML Formatacao.mp4" width="400" height="250" />
+
+        <video width="400" height="250">
+            <source src="./cap_tela/2 Estruturando HTML Formatacao.mp4" />
+        </video>
+
+        <p><span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores assumenda voluptates doloribus repellat excepturi pariatur autem doloremque quo, sequi facilis non quidem. Beatae accusantium dolor harum non ipsam cupiditate reprehenderit quia, nesciunt deleniti modi delectus tempore voluptas ipsum, ullam a.</span></p>
+
+        <p><span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores assumenda voluptates doloribus repellat excepturi pariatur autem doloremque quo, sequi facilis non quidem. Beatae accusantium dolor harum non ipsam cupiditate reprehenderit quia, nesciunt deleniti modi delectus tempore voluptas ipsum, ullam a.</span></p>        
+
+    <h3>Tag &lt;iframe&gt;</h3>
+
+    <h4>Embeds vs Iframes</h4>  
+    
+    <h5> Site Dio</h3>
+    <iframe src="http://dio.me" width="500" height="400">
+    </iframe>
+
+    <h5>Site Google Maps</h5>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d467693.36860038945!2d-47.21922036774856!3d-23.681162813126267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2sS%C3%A3o%20Paulo%2C%20State%20of%20S%C3%A3o%20Paulo!5e0!3m2!1sen!2sbr!4v1761621537563!5m2!1sen!2sbr" width="500" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h5>Site Youtube</h5>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/5aXpX3aPy5s?si=KhSCwaGhzeYEJ52K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    
+
+    <h3>Resenha: sobre cores</h3>
+
+    <div class="parentcard">
+        <div class="card1"></div>
+        <div class="card2"></div>
+    </div>
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+</body>
+</html>

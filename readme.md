@@ -1,3 +1,21 @@
+# HTML I: Conceitos Básicos
+
+## Estruturando seu HTML + Formatações
+
+Entender como formatar alguns textos pensando também em acessibilidade.\
+Estruturar melhor o HTML do projeto, preparando-o para aplicar o CSS.\
+Conhecer mais sobre como funcionam as cores no HTML.
+
+### Percurso
+
+- Formatando textos: `<strong>`, `<i>`, `<b>`, `<u>`
+- Formatando textos: `<font>`
+- Tag `<div>` e `<span>`
+- Tag `<fieldsets>`
+- Tag `<embeds>`
+- Tag `<iframes>`
+- Resenha: sobre cores
+
 # Materiais de Apoio
  
 ## Slides
